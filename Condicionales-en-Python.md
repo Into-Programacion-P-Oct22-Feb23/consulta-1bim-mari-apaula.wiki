@@ -8,13 +8,16 @@ En este caso en el lenguaje de Python existe tres palabras para ejecutar una con
 
 Las condiciones funcionan de la siguiente manera:
 
-**if** condición**:**
+**if** condición **:**
+
         líneas de código a ejecutar 
 
-**elif** otra_condicion**:**
+**elif** otra_condicion **:**
+
     líneas de código a ejecutar
 
 **else:**
+
     líneas de código a ejecutar
 
 
