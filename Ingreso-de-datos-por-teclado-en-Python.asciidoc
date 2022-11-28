@@ -1,0 +1,8 @@
+# Ingreso de datos por teclado en Python
+
+La "entrada" de un programa son los datos que llegan al programa desde el exterior. El origen más habitual actualmente es a través el teclado. Por ello cuando nos referimos a "Ingresar datos por teclado" hace referencia a escribir una cierta información en un programa donde sea el usuario el que digitalice. Por consiguiente, es necesario que cuando el usuario realice esta actividad, la información ingresada se guarde en un tipo de variables para luego ser presentada cuando el usuario lo requiera. Según el lenguaje que se escoja, en este caso Python, se requiere una cierte serie de comando o funciones específicas. 
+
+En Python, para ingresar datos por teclado es necesario recurrir a la función input(). Donde nos permite pedir datos por escrito y así guardarlas en las variables ya declaradas, las cuales recolectarán la información que será ingresada por la persona.
+Para esto primero se debe crear la variable donde vayas a almacenar el valor, agregamos un = y luego utilizamos la función input(). Dentro de esta función (es decir dentro de los paréntesis) agregamos un mensaje que ayude al usuario a saber que es lo que tiene que escribir (es necesario incluir el texto entre comillas dobles " "o simples ´ ´) ya que, al llegar a la función, el programa se detiene esperando que se escriba algo y se pulse la tecla Intro. Cuando esto se ejecute, lo que se va a presentar en pantalla será solo la frase que puso dentro de las comillas. Esto solo es para datos de tipo cadena. Si quieres guardar datos de tipo numéricos o de tipo flotante lo que se debe hacer es agregar ya sea int() para entero o float() para tipo decimal y dentro de estos paréntesis agregaren input(). 
+
+  
